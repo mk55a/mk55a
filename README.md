@@ -34,4 +34,4 @@ Unity & C# game developer based in Bengaluru, India, with **5+ years** shipping 
   <img src="assets/tools-light.svg" width="100%" alt="Unity, C#, C++, JavaScript, Three.js, Python, Firebase, Photon, Socket.IO, Jenkins, Android Studio, Xcode" />
 </picture>
 
-<p align="center"><b><a href="https://mk55a.github.io/">See it all on my portfolio →</a></b><br /><sub>Much older: <a href="https://youtu.be/RsLwHz1up_Q">portfolio reel</a></sub></p>
+<p align="center">🎞️ <a href="https://youtu.be/RsLwHz1up_Q">My older portfolio reel</a></p>
