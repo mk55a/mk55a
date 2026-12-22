@@ -1,67 +1,43 @@
-# Hey 👋 I'm Anudeep
+<a href="https://mk55a.github.io/"><img src="assets/portfolio.svg" width="100%" alt="Anudeep Mareedu. Open my portfolio at mk55a.github.io: games and films" /></a>
 
-Unity & C# game developer based in Bengaluru, India. 5+ years shipping mobile games: an in-house SDK used across 50+ live games, real-money multiplayer games, and native Android/iOS plugins.
+<h3 align="center"><a href="https://mk55a.github.io/games/">Games</a> &nbsp;·&nbsp; <a href="https://mk55a.github.io/films/">Films</a> &nbsp;·&nbsp; <a href="https://mk55a.github.io/Anudeep-Mareedu-Resume.pdf">Resume</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/mk55a">LinkedIn</a> &nbsp;·&nbsp; <a href="https://mk55a.itch.io">itch.io</a></h3>
 
-Portfolio site: (https://mk55a.github.io/)
+### Hey 👋 I'm Anudeep
 
-✨ Creating bugs since 2015, and fixing them on real devices since 2021
-Much older portfolio reel: https://youtu.be/RsLwHz1up_Q?si=efYCEifqU_56NeKE
+Unity & C# game developer based in Bengaluru, India, with **5+ years** shipping mobile games: an in-house SDK used across **50+ live games** (~30M monthly players), real-money multiplayer games, and native Android/iOS plugins.
+
+✨ Creating bugs since 2015, and fixing them on real devices since 2021.
+
 ## 🎮 Featured projects
-- **[VoxelCircut](https://github.com/mk55a/VoxelCircuit)** — Currently in progress
-- **[Trap the Cat](https://github.com/mk55a/TrapTheCat)** — Hex-grid puzzle in Unity where the hardest cat AI predicts whether it can outrun your blocks. Includes a level editor that auto-generates levels and keeps only those its solver proves winnable. Also exported as a playable ad with Unity Playworks.
-- **[Pulse Router](https://github.com/mk55a/pulse-router)** — 3D circuit puzzle for phone and desktop, built with JavaScript and Three.js (WebGL).
 
-###
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://mk55a.github.io/games/voxel-circuit/"><img src="assets/voxel-circuit.webp" width="100%" alt="Voxel Circuit gameplay: a ship fighting waves of enemies above a voxel city" /></a>
+      <h3>Voxel Circuit</h3>
+      <p>Arena shooter on a wrap-around cylinder, where everything breaks back into cubes. Unity 6. <em>In progress.</em></p>
+      <p><a href="https://mk55a.github.io/games/voxel-circuit/"><b>Case study</b></a> · <a href="https://github.com/mk55a/VoxelCircuit">Code</a></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://mk55a.github.io/games/trap-the-cat/"><img src="assets/trap-the-cat.webp" width="100%" alt="Trap the Cat gameplay: blocking hexagon tiles around a cat" /></a>
+      <h3>Trap the Cat</h3>
+      <p>Hex-grid puzzle with a cat that plans its escape, and a level editor whose solver proves every level can be won. Unity.</p>
+      <p><a href="https://mk55a.github.io/games/trap-the-cat/"><b>Case study</b></a> · <a href="https://mk55a.itch.io/trap-the-cat">Play</a> · <a href="https://github.com/mk55a/TrapTheCat">Code</a></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://mk55a.github.io/games/pulse-router/"><img src="assets/pulse-router.webp" width="100%" alt="Pulse Router gameplay: a glowing pulse racing along a 3D circuit board" /></a>
+      <h3>Pulse Router</h3>
+      <p>Draw one glowing path, light every node, reach the exit. 3D browser puzzle in JavaScript and Three.js.</p>
+      <p><a href="https://mk55a.github.io/games/pulse-router/"><b>Case study</b></a> · <a href="https://mk55a.github.io/pulse-router/">Play</a> · <a href="https://github.com/mk55a/pulse-router">Code</a></p>
+    </td>
+  </tr>
+</table>
 
-<h2 align="left">I have used</h2>
+## 🛠️ What I work with
 
-###
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg" />
+  <img src="assets/tools-light.svg" width="100%" alt="Unity, C#, C++, JavaScript, Three.js, Python, Firebase, Photon, Socket.IO, Jenkins, Android Studio, Xcode" />
+</picture>
 
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg" height="40" alt="unity logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" height="40" alt="visualstudio logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" height="40" alt="androidstudio logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/socketio/socketio-original.svg" height="40" alt="socketio logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unrealengine/unrealengine-original.svg" height="40" alt="unrealengine logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blender/blender-original.svg" height="40" alt="blender logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="40" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/premierepro/premierepro-plain.svg" height="40" alt="premierepro logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/slack/slack-original.svg" height="40" alt="slack logo"  />
-</div>
-
-###
-
-
-
-
-
-<!--
-**mk55a** is a ✨ MKSS Anudeep's ✨ github repository ! 
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center"><b><a href="https://mk55a.github.io/">See it all on my portfolio →</a></b><br /><sub>Much older: <a href="https://youtu.be/RsLwHz1up_Q">portfolio reel</a></sub></p>
