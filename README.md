@@ -1,6 +1,6 @@
-<a href="https://mk55a.github.io/"><img src="assets/portfolio.svg" width="100%" alt="Anudeep Mareedu. Open my portfolio at mk55a.github.io: games and films" /></a>
+<a href="https://mk55a.github.io/?campaign=github"><img src="assets/portfolio.svg" width="100%" alt="Anudeep Mareedu. Open my portfolio at mk55a.github.io: games and films" /></a>
 
-<h3 align="center"><a href="https://mk55a.github.io/games/">Games</a> &nbsp;·&nbsp; <a href="https://mk55a.github.io/films/">Films</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/mk55a">LinkedIn</a> &nbsp;·&nbsp; <a href="https://mk55a.itch.io">itch.io</a></h3>
+<h3 align="center"><a href="https://mk55a.github.io/games/?campaign=github">Games</a> &nbsp;·&nbsp; <a href="https://mk55a.github.io/films/?campaign=github">Films</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/mk55a">LinkedIn</a> &nbsp;·&nbsp; <a href="https://mk55a.itch.io">itch.io</a></h3>
 
 ### Hey 👋 I'm Anudeep
 
@@ -13,15 +13,15 @@ Unity & C# game developer based in Bengaluru, India, with **5+ years** shipping 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://mk55a.github.io/games/voxel-circuit/"><img src="assets/voxel-circuit.webp" width="100%" alt="Voxel Circuit gameplay: a ship fighting waves of enemies above a voxel city" /></a>
+      <a href="https://mk55a.github.io/games/voxel-circuit/?campaign=github"><img src="assets/voxel-circuit.webp" width="100%" alt="Voxel Circuit gameplay: a ship fighting waves of enemies above a voxel city" /></a>
       <h3 align="center">Voxel Circuit</h3>
     </td>
     <td width="33%" valign="top">
-      <a href="https://mk55a.github.io/games/trap-the-cat/"><img src="assets/trap-the-cat.webp" width="100%" alt="Trap the Cat gameplay: blocking hexagon tiles around a cat" /></a>
+      <a href="https://mk55a.github.io/games/trap-the-cat/?campaign=github"><img src="assets/trap-the-cat.webp" width="100%" alt="Trap the Cat gameplay: blocking hexagon tiles around a cat" /></a>
       <h3 align="center">Trap the Cat</h3>
     </td>
     <td width="33%" valign="top">
-      <a href="https://mk55a.github.io/games/pulse-router/"><img src="assets/pulse-router.webp" width="100%" alt="Pulse Router gameplay: a glowing pulse racing along a 3D circuit board" /></a>
+      <a href="https://mk55a.github.io/games/pulse-router/?campaign=github"><img src="assets/pulse-router.webp" width="100%" alt="Pulse Router gameplay: a glowing pulse racing along a 3D circuit board" /></a>
       <h3 align="center">Pulse Router</h3>
     </td>
   </tr>
