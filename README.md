@@ -1,6 +1,6 @@
-<a href="https://mk55a.github.io/?campaign=github"><img src="assets/portfolio.svg" width="100%" alt="Anudeep Mareedu. Open my portfolio at mk55a.github.io: games and films" /></a>
+<a href="https://mk55a.github.io/?campaign=github"><img src="assets/portfolio.svg" width="100%" alt="Anudeep Mareedu. Open my portfolio at mk55a.github.io" /></a>
 
-<h3 align="center"><a href="https://mk55a.github.io/games/?campaign=github">Games</a> &nbsp;·&nbsp; <a href="https://mk55a.github.io/films/?campaign=github">Films</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/mk55a">LinkedIn</a> &nbsp;·&nbsp; <a href="https://mk55a.itch.io">itch.io</a></h3>
+<h3 align="center"><a href="https://mk55a.github.io/games/?campaign=github">Games</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/mk55a">LinkedIn</a> &nbsp;·&nbsp; <a href="https://mk55a.itch.io">itch.io</a></h3>
 
 ### Hey 👋 I'm Anudeep
 
